@@ -1,0 +1,1 @@
+{"name":"pclab-workshop-client","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"dependencies":{"@modelcontextprotocol/sdk":"1.32.3","zod":"3.25.76"}}

@@ -29,6 +29,21 @@ Check the first match and verify it locally. The response keeps `verified_cause`
 
 [Implementation and review handoff](https://mcp.pclab-24.com/en/agent-workflows/handoff) · [Failure report template](https://mcp.pclab-24.com/pipeline.json) · [All English checklists](https://mcp.pclab-24.com/en/agent-workflows/troubleshooting)
 
+### Reproduce the “done but unchanged” failure
+
+Run the request above. Check `result.structuredContent.matches[0].code` for 11 and `result.structuredContent.verified_cause` for false.
+The first value selects a guide. The second keeps the cause open until you test it.
+
+1. In a local test project, create two files, `index.html` and `shop.html`, each with a link labelled “Order”.
+2. Open `index.html`. Change only the label in `shop.html` to “Start order”. Refresh the original tab.
+3. Compare the loaded filename with the edited filename. The original tab should still show “Order”.
+4. Edit the intended file. Refresh the same tab. Verify both the new label and the link destination.
+
+[Worked example in English](https://mcp.pclab-24.com/en/agents/quickstart#example) · [Проверка на русском](https://mcp.pclab-24.com/agents/quickstart#example)
+
+Для русского примера передайте `{"problem":"Агент пишет готово, а ничего не поменялось","language":"ru"}` в поле `arguments`.
+Ожидаемый первый результат — [разбор №11](https://mcp.pclab-24.com/library/d21). Сверьте файл, который открыл браузер, с файлом из отчёта агента.
+
 ## Run the example client
 
 Use Node.js 22 or newer. Run these commands from the repository folder.

@@ -44,6 +44,21 @@ Use the individual guide or service URL as the source. For services, `price.amou
 
 [Открытый справочник на русском](https://mcp.pclab-24.com/library/?view=agents) содержит цены, условия и первые проверки для 34 сбоев. Личные данные для чтения не нужны.
 
+## Read-only AI agent diagnostics · Диагностика без заказов
+
+For troubleshooting only, use Streamable HTTP at `https://mcp.pclab-24.com/mcp/diagnostics`. No sign-in or API key. This endpoint exposes exactly two tools. It cannot create orders, run commands, access repositories or generate media.
+
+[Connection instructions and all 34 bilingual guides](https://mcp.pclab-24.com/agents/diagnostics)
+
+| Example symptom | First match | What to verify |
+| --- | --- | --- |
+| My agent ignores instructions in CLAUDE.md | 1 | Ask it to restate the applicable rule. |
+| Агент пишет «готово», а сайт не изменился | 11 | Сравните загруженный файл с изменённым. |
+| The agent is stuck in a loop | 24 | Compare the causes of the last two failures. |
+| Агент придумал лишние проверки | 27 | Установите, кто ввёл каждое ограничение и зачем. |
+
+Call `diagnose` with a short, non-sensitive `problem` and `language` (`ru` or `en`). Choose a match. Pass its `code` and the same language to `guide`. Use the returned article URL directly. Code 11 points to [d21 in Russian](https://mcp.pclab-24.com/library/d21) and [d99 in English](https://mcp.pclab-24.com/library/d99). Empty matches mean the library found no relevant checklist. A match suggests a check, not a confirmed diagnosis.
+
 ## Connect directly
 
 Add a remote MCP server in a compatible client. Choose Streamable HTTP and enter https://mcp.pclab-24.com/mcp without authentication. This example client only reads public resources and guidance. The hosted server also supports optional, customer-confirmed order quotes.

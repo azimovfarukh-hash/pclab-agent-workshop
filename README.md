@@ -2,6 +2,23 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Free checks and five field studies
+
+[Seven browser checks](https://mcp.pclab-24.com/en/agents/check) · [34 failure patterns](https://mcp.pclab-24.com/en/agents/atlas) · [Five studies](https://mcp.pclab-24.com/en/agents/studies) · [Русская версия](https://mcp.pclab-24.com/agents/check)
+
+The main /mcp endpoint also supports five read-only diagnostics. Use only observations you are authorized to share. Never send logs, personal data, credentials or source files. The separate /mcp/diagnostics endpoint stays limited to diagnose and guide.
+
+| Tool | Example arguments |
+|---|---|
+| check_completion | {"language":"en","values":{"revision":true,"behavior":false,"evidence":false}} |
+| detect_loop | {"language":"en","values":{"attempts":3,"same":true,"newEvidence":false}} |
+| audit_rules | {"language":"en","values":{"loaded":true,"conflict":false,"checked":false}} |
+| audit_workflow | {"language":"en","mode":"workflow","values":{"work":25,"wait":75,"owner":true}} |
+| audit_workflow | {"language":"en","mode":"approvals","values":{"count":4,"source":true,"duplicates":true}} |
+| prepare_consultation | {"language":"en","values":{"task":true,"proof":false,"limits":true}} |
+
+These checks neither contact a consultant nor authorize changes or payments.
+
 ## Field guide and runnable example
 
 - [Deployment checks, test loops and extra approvals](https://azimovfarukh-hash.github.io/pclab-agent-workshop/) · Three decision tables and 34 checks.

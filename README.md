@@ -2,6 +2,27 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Read the public catalog without an MCP client
+
+[Open the catalog](https://mcp.pclab-24.com/library/?view=agents) · [JSON for agents](https://mcp.pclab-24.com/api/v1/library?view=agents)
+
+Read-only GET and HEAD. No sign-in or customer data required. Use the complete URL including `?view=agents`. The original library API without this parameter returns a list of articles.
+
+~~~python
+import json
+from urllib.request import urlopen
+
+url = "https://mcp.pclab-24.com/api/v1/library?view=agents"
+with urlopen(url, timeout=12) as response:
+    catalog = json.load(response)
+guide = next(g for g in catalog["guides"] if g["code"] == 11)
+print(guide["en"]["title"], guide["en"]["url"])
+~~~
+
+Use the individual guide or service URL as the source. For services, `price.amount` is in TJS. A null amount requires a quote. Check `period` and the separate one-time `launch` fee before quoting a monthly plan. If a request returns 429, wait for the time specified in Retry-After.
+
+[Открытый справочник на русском](https://mcp.pclab-24.com/library/?view=agents) содержит цены, условия и первые проверки для 34 сбоев. Личные данные для чтения не нужны.
+
 ## Connect directly
 
 Add a remote MCP server in a compatible client. Choose Streamable HTTP and enter https://mcp.pclab-24.com/mcp without authentication. This example client only reads public resources and guidance. The hosted server also supports optional, customer-confirmed order quotes.

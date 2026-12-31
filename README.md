@@ -2,6 +2,11 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Field guide and runnable example
+
+- [Deployment checks, test loops and extra approvals](https://azimovfarukh-hash.github.io/pclab-agent-workshop/) · Three decision tables and 34 checks.
+- [A failing Node.js test for a coding agent stuck in a retry loop](https://dev.to/farukh_azimov/the-same-test-fails-again-how-to-stop-a-coding-agents-retry-loop-5dk4) · Reproduce the failure and verify the fix.
+
 ## Troubleshoot an AI coding agent locally · Проверка ИИ-агента
 
 Use [checklist.mjs](./checklist.mjs) with Node.js 22+. No packages or API key are required. The client downloads the public index once per run. It selects the symptom locally. It never uploads your prompt, project files or logs.

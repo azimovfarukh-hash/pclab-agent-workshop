@@ -2,6 +2,14 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Try the workshop on Hugging Face
+
+1. [Agent Doctor](https://huggingface.co/spaces/tikitikum/agent-doctor) runs four checks in your browser. Try **Retries** with three identical attempts and no new evidence. Compare the last two inputs before another run.
+2. [Agent Failure Atlas](https://huggingface.co/datasets/tikitikum/agent-failure-atlas) maps 34 symptoms to English and Russian guides. Each row includes a first check and both article links.
+3. [Agent Benchmark](https://huggingface.co/datasets/tikitikum/agent-benchmark) contains 48 synthetic regression cases for six MCP tools. Review the expected fields before running the optional network checks.
+
+The checklist cannot inspect your deployment. The benchmark tests selected response fields, not general agent performance.
+
 ## From a symptom to a verifiable check
 
 Start with `diagnose` when a coding agent repeats a failed fix, overlooks a rule or claims a release you cannot see. Use `guide` with the returned checklist code. The article URL and checklist number use different identifiers. If no guide fits, use the clarification question. Do not assume a cause or forward private logs.

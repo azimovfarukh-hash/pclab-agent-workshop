@@ -2,6 +2,27 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Troubleshoot an AI coding agent locally · Проверка ИИ-агента
+
+Use [checklist.mjs](./checklist.mjs) with Node.js 22+. No packages or API key are required. The client downloads the public index once per run. It selects the symptom locally. It never uploads your prompt, project files or logs.
+
+~~~sh
+node checklist.mjs --test
+node checklist.mjs ru loop
+node checklist.mjs en conflict
+~~~
+
+| Local choice | English checklist | Разбор на русском |
+| --- | --- | --- |
+| `rules` | [Agent ignores instructions](https://mcp.pclab-24.com/library/d89) | [Агент забывает правила](https://mcp.pclab-24.com/library/d11) |
+| `loop` | [Repeated failed fixes](https://mcp.pclab-24.com/library/d113) | [Агент зациклился](https://mcp.pclab-24.com/library/d34) |
+| `unchanged` | [No visible change](https://mcp.pclab-24.com/library/d99) | [Агент отчитался, на сайте ничего не изменилось](https://mcp.pclab-24.com/library/d21) |
+| `conflict` | [Overwritten edits](https://mcp.pclab-24.com/library/d95) | [Агенты затирают правки друг друга](https://mcp.pclab-24.com/library/d17) |
+
+For `ru loop`, expect code 24 and a source ending in `/d34`. For `en conflict`, expect code 7 and `/d95`. The offline test rejects missing or duplicate guides and unexpected source URLs.
+
+Пример с `ru loop` выдаёт первые проверки и ссылку на разбор. Выберите одну проверку. Запишите результат до повторной попытки. Пример не читает ваш проект и не устанавливает причину сбоя.
+
 ## Read the public catalog without an MCP client
 
 [Open the catalog](https://mcp.pclab-24.com/library/?view=agents) · [JSON for agents](https://mcp.pclab-24.com/api/v1/library?view=agents)

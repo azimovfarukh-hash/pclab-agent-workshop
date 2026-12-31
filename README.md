@@ -2,6 +2,26 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## From a symptom to a verifiable check
+
+Start with `diagnose` when a coding agent repeats a failed fix, overlooks a rule or claims a release you cannot see. Use `guide` with the returned checklist code. The article URL and checklist number use different identifiers. If no guide fits, use the clarification question. Do not assume a cause or forward private logs.
+
+**Example.** An agent reports a successful deployment but the page is unchanged. Check the revision actually serving the page, then reproduce the expected behavior. See the [English checklist](https://mcp.pclab-24.com/library/d99) or [русский разбор](https://mcp.pclab-24.com/library/d21).
+
+### Estimate workflow costs before running jobs
+
+[Browser calculators](https://mcp.pclab-24.com/en/agents/lab) · [Калькуляторы на русском](https://mcp.pclab-24.com/agents/lab) · [Ten lessons from the workflow](https://mcp.pclab-24.com/en/agents/lab#cases)
+
+Call `lab_calculate` on the main endpoint with one scenario. This example uses hypothetical inputs for jobs of equal duration.
+
+```json
+{"scenario":{"mode":"minutes","values":{"remaining":3000,"runs":100,"jobs":4,"minutes":10}},"language":"en"}
+```
+
+Expected result: 4,000 minutes in total, 1,000 beyond the allowance, and `extra_usd: null`. The rate is unknown. Verify your account terms before starting. Other modes cover reruns, handoff recall, parallel capacity, elapsed times and token costs. No billing account is accessed.
+
+Use the [two-tool diagnostic endpoint](https://mcp.pclab-24.com/agents/diagnostics) when workflow calculations and service quotes are unnecessary. To identify your own monitoring traffic, send the optional header `X-PCLab-Check: self-test`. It grants no access or additional quota.
+
 ## Free checks and five field studies
 
 [Seven browser checks](https://mcp.pclab-24.com/en/agents/check) · [34 failure patterns](https://mcp.pclab-24.com/en/agents/atlas) · [Five studies](https://mcp.pclab-24.com/en/agents/studies) · [Русская версия](https://mcp.pclab-24.com/agents/check)

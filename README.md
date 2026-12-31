@@ -4,10 +4,30 @@ Find a troubleshooting checklist for an AI coding assistant. Search by symptom o
 
 ## Connect directly
 
-Add a remote MCP server in a compatible client. Choose Streamable HTTP and enter https://mcp.pclab-24.com/mcp without authentication. The service is read-only.
+Add a remote MCP server in a compatible client. Choose Streamable HTTP and enter https://mcp.pclab-24.com/mcp without authentication. This example client only reads public resources and guidance. The hosted server also supports optional, customer-confirmed order quotes.
 
 - **diagnose** takes a short problem (1–400 characters) and language (en or ru). It returns up to three matches.
 - **guide** takes a code (1–34) and language (en or ru). It returns a single checklist.
+
+## Diagnose a symptom without sharing your project
+
+[English quickstart](https://mcp.pclab-24.com/en/agents/quickstart) · [Диагностика на русском](https://mcp.pclab-24.com/agents/quickstart) · [34 bilingual guide pairs in JSON](https://mcp.pclab-24.com/agents/diagnostics.json)
+
+| Symptom | First check | Guide |
+| --- | --- | --- |
+| The agent says “done” but the app looks unchanged | Check which revision and file the running app loads. | [11](https://mcp.pclab-24.com/library/d99) |
+| The agent repeats a failed fix | Require a new hypothesis and a check that could disprove it before the next attempt. | [24](https://mcp.pclab-24.com/library/d113) |
+| Two agents overwrite each other | Give each file one owner. Have another agent verify both changes together. | [7](https://mcp.pclab-24.com/library/d95) |
+
+A minimal MCP tools/call example follows.
+
+~~~json
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"diagnose","arguments":{"problem":"The agent says done but nothing changed","language":"en"}}}
+~~~
+
+Check the first match and verify it locally. The response keeps `verified_cause` false. A request for a service or workflow may return a resource link instead of a checklist.
+
+[Implementation and review handoff](https://mcp.pclab-24.com/en/agent-workflows/handoff) · [Failure report template](https://mcp.pclab-24.com/pipeline.json) · [All English checklists](https://mcp.pclab-24.com/en/agent-workflows/troubleshooting)
 
 ## Run the example client
 

@@ -35,6 +35,8 @@ The fictional campaign above costs **25 TJS per lead** and **125 TJS per sale**.
 
 ## Try the workshop on Hugging Face
 
+[Open the complete PC LAB 24 collection](https://huggingface.co/collections/tikitikum/pc-lab-24-ai-agent-troubleshooting) to move from a symptom to a checklist and a repeatable test.
+
 1. [Agent Doctor](https://huggingface.co/spaces/tikitikum/agent-doctor) runs four checks in your browser. Try **Retries** with three identical attempts and no new evidence. Compare the last two inputs before another run.
 2. [Agent Failure Atlas](https://huggingface.co/datasets/tikitikum/agent-failure-atlas) maps 34 symptoms to English and Russian guides. Each row includes a first check and both article links.
 3. [Agent Benchmark](https://huggingface.co/datasets/tikitikum/agent-benchmark) contains 48 synthetic regression cases for six MCP tools. Review the expected fields before running the optional network checks.

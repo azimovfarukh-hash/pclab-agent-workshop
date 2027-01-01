@@ -10,12 +10,17 @@ small,header b,dt{font:bold 14px/1.5 ui-monospace,monospace;letter-spacing:.02em
 main{max-width:830px}h1{font-size:clamp(34px,6vw,64px)}h2{font-size:clamp(23px,4vw,32px)}
 pre,code,main{overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#153f35;color:#fff;padding:20px;font-size:15px;border-radius:8px}
 p{max-width:70ch}header a{font-weight:650}blockquote{font-size:1.15em}section{padding:24px 0}
+
+.setup59{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}
+.setup59 span{width:100%;font-size:15px;line-height:1.45}
+.setup59 a{font-size:16px;line-height:24px;font-weight:600;border:1px solid #15493e;border-radius:6px;color:#15493e;text-decoration:none;padding:10px 17px}
+.setup59 a:hover,.setup59 a:focus-visible{background:#15493e;color:white}
 </style></head>
 <body><main><header><a href="./#connectors">PC LAB 24 / MCP</a><a lang="ru" href="./photo-restoration-brief-ru.html">Русский</a></header>
 <article><h1>How do I request a photo restoration brief without uploading a photo?</h1><p>A family has one damaged photograph. Can an agent prepare a brief before anyone shares the original?</p><blockquote>Choose photo restoration and enter the number of images. Leave duration out. Decide whether to preserve the original colours or request colourisation.</blockquote><p>The tool returns a Russian draft. Price is unset. No order was sent and no generation started. Review the draft before requesting a quote. Keep private photos out of MCP.</p><nav><a href="https://mcp.pclab-24.com/agency/photo">See photo restoration services</a></nav>
 <section><small>CREATIVE STUDIO / MCP</small><h2>Try the example</h2>
 <p>Add this Streamable HTTP address to your MCP client. Use anonymous inputs only.</p>
-<code>https://creative-mcp.pclab-24.com/mcp</code><p>Use these parameters for <code>tools/call</code></p><pre>{
+<code>https://creative-mcp.pclab-24.com/mcp</code><div class="setup59"><span>Open setup in your desktop editor. Check the address before connecting. Includes an offer tool requiring consent. Payment is separate in Telegram.</span><a aria-label="VS Code · Creative Studio" href="vscode:mcp/install?%7B%22name%22%3A%22pclab24-creative%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fcreative-mcp.pclab-24.com%2Fmcp%22%7D">VS Code</a><a aria-label="Cursor · Creative Studio" href="cursor://anysphere.cursor-deeplink/mcp/install?name=pclab24-creative&amp;config=eyJ1cmwiOiJodHRwczovL2NyZWF0aXZlLW1jcC5wY2xhYi0yNC5jb20vbWNwIn0%3D">Cursor</a></div><p>Use these parameters for <code>tools/call</code></p><pre>{
   "name": "draft_media_brief",
   "arguments": {
     "service": "photo",

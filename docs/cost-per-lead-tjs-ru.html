@@ -10,12 +10,17 @@ small,header b,dt{font:bold 14px/1.5 ui-monospace,monospace;letter-spacing:.02em
 main{max-width:830px}h1{font-size:clamp(34px,6vw,64px)}h2{font-size:clamp(23px,4vw,32px)}
 pre,code,main{overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#153f35;color:#fff;padding:20px;font-size:15px;border-radius:8px}
 p{max-width:70ch}header a{font-weight:650}blockquote{font-size:1.15em}section{padding:24px 0}
+
+.setup59{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}
+.setup59 span{width:100%;font-size:15px;line-height:1.45}
+.setup59 a{font-size:16px;line-height:24px;font-weight:600;border:1px solid #15493e;border-radius:6px;color:#15493e;text-decoration:none;padding:10px 17px}
+.setup59 a:hover,.setup59 a:focus-visible{background:#15493e;color:white}
 </style></head>
 <body><main><header><a href="./#connectors">PC LAB 24 / MCP</a><a lang="en" href="./cost-per-lead-tjs.html">English</a></header>
 <article><h1>Сколько стоит заявка в сомони?</h1><p>Условная кампания стоила 500 сомони. Обратились 20 человек, четверо купили. Сколько стоили заявка и продажа?</p><blockquote>Заявка обошлась в 25 сомони. Продажа стоила 125 сомони. Доля покупателей составила 20%.</blockquote><p>Разделите 500 на 20 для заявки и на 4 для продажи. Для конверсии разделите 4 на 20. Считайте каждого человека один раз за один период. Это учебный пример.</p><nav><a href="https://business-mcp.pclab-24.com/">Посмотреть услуги PC LAB 24</a></nav>
 <section><small>BUSINESS SERVICES / MCP</small><h2>Проверить пример</h2>
 <p>Добавьте этот адрес в клиент MCP. Выберите Streamable HTTP. Используйте только обезличенные данные.</p>
-<code>https://business-mcp.pclab-24.com/mcp</code><p>Параметры для <code>tools/call</code></p><pre>{
+<code>https://business-mcp.pclab-24.com/mcp</code><div class="setup59"><span>Откройте настройки в редакторе. Перед подключением сверьте адрес.</span><a aria-label="VS Code · Business Services" href="vscode:mcp/install?%7B%22name%22%3A%22pclab24-business%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fbusiness-mcp.pclab-24.com%2Fmcp%22%7D">VS Code</a><a aria-label="Cursor · Business Services" href="cursor://anysphere.cursor-deeplink/mcp/install?name=pclab24-business&amp;config=eyJ1cmwiOiJodHRwczovL2J1c2luZXNzLW1jcC5wY2xhYi0yNC5jb20vbWNwIn0%3D">Cursor</a></div><p>Параметры для <code>tools/call</code></p><pre>{
   "name": "calculate_campaign_metrics",
   "arguments": {
     "spendTjs": 500,

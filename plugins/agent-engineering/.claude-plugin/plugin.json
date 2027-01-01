@@ -1,0 +1,24 @@
+{
+  "name": "agent-engineering",
+  "version": "1.0.0",
+  "description": "Diagnose coding agent retry loops, missing release evidence and handoff delays with nine read-only MCP tools.",
+  "author": {
+    "name": "PC LAB 24"
+  },
+  "homepage": "https://engineering-mcp.pclab-24.com/",
+  "repository": "https://github.com/azimovfarukh-hash/pclab-agent-workshop",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/azimovfarukh-hash/pclab-agent-workshop/blob/main/plugins/agent-engineering/PRIVACY.md",
+  "keywords": [
+    "mcp",
+    "debugging",
+    "coding-agents"
+  ],
+  "mcpServers": {
+    "pclab24-engineering": {
+      "type": "http",
+      "url": "https://engineering-mcp.pclab-24.com/mcp"
+    }
+  }
+}

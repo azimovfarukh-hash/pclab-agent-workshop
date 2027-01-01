@@ -4,6 +4,19 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Connect with Claude Code
+
+Install the optional [Agent Engineering plugin](./plugins/agent-engineering/) from the PC LAB 24 marketplace. It registers only the nine diagnostic tools. No media orders, payment tools, local hooks or API keys are included.
+
+```sh
+claude plugin marketplace add azimovfarukh-hash/pclab-agent-workshop
+claude plugin install agent-engineering@pclab24-tools
+```
+
+Start a new session and check `/mcp`. Review arguments before using tools. Use only anonymized inputs. [How data is processed](./plugins/agent-engineering/PRIVACY.md). Your Claude plan or API charges still apply.
+
+To disconnect, uninstall Agent Engineering in the plugin manager. Remove the PC LAB 24 marketplace if you no longer need it.
+
 ## Connect with GitHub Copilot CLI or VS Code
 
 [View the opt-in MCP configuration](https://azimovfarukh-hash.github.io/pclab-agent-workshop/copilot-mcp.json). This example exposes 20 explicitly named tools for queries, calculations and drafts. It excludes Telegram offers.

@@ -1,0 +1,15 @@
+{
+  "name": "pclab24-tools",
+  "metadata": {
+    "description": "PC LAB 24 tools for diagnosing AI coding agent failures."
+  },
+  "owner": {
+    "name": "PC LAB 24"
+  },
+  "plugins": [
+    {
+      "name": "agent-engineering",
+      "source": "./plugins/agent-engineering"
+    }
+  ]
+}

@@ -321,6 +321,33 @@ For `ru loop`, expect code 24 and a source ending in `/d34`. For `en conflict`, 
 
 Пример с `ru loop` выдаёт первые проверки и ссылку на разбор. Выберите одну проверку. Запишите результат до повторной попытки. Пример не читает ваш проект и не устанавливает причину сбоя.
 
+## Connect from Python
+
+Use the official [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). Tested with Python 3.11 and mcp 1.30.0. Install with `python -m pip install mcp==1.30.0` in a virtual environment. This example lists tools only. It does not submit orders or start generation.
+
+~~~python
+import asyncio
+from mcp import ClientSession
+from mcp.client.streamable_http import streamable_http_client
+
+async def main():
+    for group in ("engineering", "business", "creative"):
+        url = f"https://{group}-mcp.pclab-24.com/mcp"
+        async with streamable_http_client(url) as (reader, writer, _):
+            async with ClientSession(reader, writer) as session:
+                await session.initialize()
+                tools = (await session.list_tools()).tools
+                print(group, len(tools), [t.name for t in tools])
+
+asyncio.run(main())
+~~~
+
+Expected counts at verification: engineering 9, business 6, creative 6. In VS Code use **MCP: List Servers → Start Server** for each stopped connection. The Output panel shows the discovered tools.
+
+**HTTP 403 with Cloudflare 1010** — the default Python urllib client signature may be rejected. Use the SDK above for MCP. For ordinary HTTP requests, identify your own application with an accurate User-Agent. [Cloudflare explanation](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/).
+
+**Для Python.** Пример выше выводит список инструментов без заказа. Если urllib получает ошибку 1010, используйте официальный клиент MCP. Для чтения каталога укажите название своей программы.
+
 ## Read the public catalog without an MCP client
 
 [Open the catalog](https://mcp.pclab-24.com/library/?view=agents) · [JSON for agents](https://mcp.pclab-24.com/api/v1/library?view=agents)
@@ -329,10 +356,10 @@ Read-only GET and HEAD. No sign-in or customer data required. Use the complete U
 
 ~~~python
 import json
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 url = "https://mcp.pclab-24.com/api/v1/library?view=agents"
-with urlopen(url, timeout=12) as response:
+with urlopen(Request(url, headers={"User-Agent":"PCLab24-CatalogExample/1.0 Python"}), timeout=12) as response:
     catalog = json.load(response)
 guide = next(g for g in catalog["guides"] if g["code"] == 11)
 print(guide["en"]["title"], guide["en"]["url"])

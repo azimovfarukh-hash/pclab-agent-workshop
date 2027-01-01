@@ -4,6 +4,10 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Connect with Cline CLI
+
+[Pick one connection and follow its installation guide](./llms-install.md). The three commands were tested individually on Windows with Cline CLI 3.0.77 in disposable settings. Cline listed all three remote connections. No AI model, order or payment was used.
+
 ## Connect with Cursor
 
 [Open the tested Cursor configuration](https://azimovfarukh-hash.github.io/pclab-agent-workshop/cursor-mcp.json). Copy only the entries you need into the `mcpServers` object in your project's `.cursor/mcp.json`. Preserve existing entries. Review each endpoint in Cursor before enabling it. No key or local server is required.

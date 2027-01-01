@@ -4,6 +4,8 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+[Connect VS Code, Cursor, Kiro, LM Studio or Zed](https://azimovfarukh-hash.github.io/pclab-agent-workshop/#connectors) · [OpenCode, JetBrains AI Assistant and Continue](#additional-mcp-clients) · [Gemini CLI](#connect-with-gemini-cli) · [Cline](./llms-install.md)
+
 ## Connect with Claude Code
 
 Install the optional [Agent Engineering plugin](./plugins/agent-engineering/) from the PC LAB 24 marketplace. It registers only the nine diagnostic tools. No media orders, payment tools, local hooks or API keys are included.
@@ -73,6 +75,132 @@ Choose one task. Check the HTTPS address in Kiro before confirming. No tools are
 | Choose a model or draft a media brief | [Add PC LAB 24 Creative Studio to Kiro](https://kiro.dev/launch/mcp/add?name=pclab-creative&config=%7B%22url%22%3A%22https%3A%2F%2Fcreative-mcp.pclab-24.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
 
 [How Kiro install links work](https://kiro.dev/docs/mcp/share/) · [Privacy](https://mcp.pclab-24.com/privacy) · [Support](https://github.com/azimovfarukh-hash/pclab-agent-workshop/issues)
+
+## Additional MCP clients
+
+Pick one service. Expand its examples and copy only the block for your client. Merge entries into existing settings to keep other servers. Review permissions before connecting. These examples use public HTTPS endpoints and require no PC LAB 24 key. Your client or model provider may charge for use.
+
+Client guides: [OpenCode](https://opencode.ai/docs/mcp-servers/), [JetBrains AI Assistant](https://www.jetbrains.com/help/ai-assistant/mcp.html), [Continue](https://docs.continue.dev/customize/deep-dives/mcp-examples).
+
+<details><summary>PC LAB 24 Agent Engineering</summary>
+
+Example: Why does my agent repeat the same failing step? Provide a short anonymized symptom, without logs.
+
+**OpenCode**
+
+```json
+{
+  "mcp": {
+    "pclab24-engineering": {
+      "type": "remote",
+      "url": "https://engineering-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**JetBrains AI Assistant**
+
+```json
+{
+  "mcpServers": {
+    "pclab24-engineering": {
+      "url": "https://engineering-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**Continue**
+
+```yaml
+mcpServers:
+  - name: pclab24-engineering
+    type: streamable-http
+    url: https://engineering-mcp.pclab-24.com/mcp
+```
+
+</details>
+
+<details><summary>PC LAB 24 Business Services</summary>
+
+Example: I spent 500 TJS and got 20 leads. What did each lead cost? Expected result: 25 TJS.
+
+**OpenCode**
+
+```json
+{
+  "mcp": {
+    "pclab24-business": {
+      "type": "remote",
+      "url": "https://business-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**JetBrains AI Assistant**
+
+```json
+{
+  "mcpServers": {
+    "pclab24-business": {
+      "url": "https://business-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**Continue**
+
+```yaml
+mcpServers:
+  - name: pclab24-business
+    type: streamable-http
+    url: https://business-mcp.pclab-24.com/mcp
+```
+
+</details>
+
+<details><summary>PC LAB 24 Creative Studio</summary>
+
+Example: Draft a restoration brief for a faded portrait. Do not create an offer. This connection also exposes an optional Telegram offer tool. Payment requires separate confirmation.
+
+**OpenCode**
+
+```json
+{
+  "mcp": {
+    "pclab24-creative": {
+      "type": "remote",
+      "url": "https://creative-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**JetBrains AI Assistant**
+
+```json
+{
+  "mcpServers": {
+    "pclab24-creative": {
+      "url": "https://creative-mcp.pclab-24.com/mcp"
+    }
+  }
+}
+```
+
+**Continue**
+
+```yaml
+mcpServers:
+  - name: pclab24-creative
+    type: streamable-http
+    url: https://creative-mcp.pclab-24.com/mcp
+```
+
+</details>
 
 ## Ten reproducible agent checks
 

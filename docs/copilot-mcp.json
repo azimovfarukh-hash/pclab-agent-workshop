@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "pclab24-engineering": {
+      "type": "http",
+      "url": "https://engineering-mcp.pclab-24.com/mcp",
+      "tools": [
+        "analyze_process_delays",
+        "calculate_workflow_metrics",
+        "detect_retry_loop",
+        "evaluate_rule_compliance",
+        "find_symptom_matches",
+        "get_handoff_protocol",
+        "lookup_pipeline_stage",
+        "read_checklists",
+        "verify_release_evidence"
+      ]
+    },
+    "pclab24-business": {
+      "type": "http",
+      "url": "https://business-mcp.pclab-24.com/mcp",
+      "tools": [
+        "calculate_campaign_metrics",
+        "check_consultation_report",
+        "compare_promotion_plans",
+        "create_consultation_report",
+        "get_consultation_template",
+        "search_pclab_services"
+      ]
+    },
+    "pclab24-creative": {
+      "type": "http",
+      "url": "https://creative-mcp.pclab-24.com/mcp",
+      "tools": [
+        "check_offer_expiry",
+        "compare_scene_models",
+        "draft_media_brief",
+        "export_media_brief",
+        "revise_media_brief"
+      ]
+    }
+  }
+}

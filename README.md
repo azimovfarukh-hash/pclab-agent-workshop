@@ -4,6 +4,19 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Connect with GitHub Copilot CLI or VS Code
+
+[View the opt-in MCP configuration](https://azimovfarukh-hash.github.io/pclab-agent-workshop/copilot-mcp.json). This example exposes 20 explicitly named tools for queries, calculations and drafts. It excludes Telegram offers.
+
+1. Choose one entry from `mcpServers`. Use `pclab24-engineering` for coding agents, `pclab24-business` for campaign costs or `pclab24-creative` for media planning.
+2. Open your Copilot user configuration at `~/.copilot/mcp-config.json` (or `$COPILOT_HOME/mcp-config.json` with a custom home). Merge the chosen entry into `mcpServers`. Preserve other settings. Review the URL and tool list before saving.
+3. In Copilot CLI, check `copilot mcp list`. In VS Code, use the Copilot harness and review the server under Copilot Global. Keep approvals enabled. Only send anonymous examples.
+4. To disconnect, remove the selected entry from the same configuration.
+
+Copilot CLI 1.0.129 on Windows listed all three entries in an isolated profile. We checked discovery separately against each live endpoint. No model session or payment was used.
+
+[VS Code configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) · [GitHub Copilot CLI setup](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers)
+
 ## Connect with Cline CLI
 
 [Pick one connection and follow its installation guide](./llms-install.md). The three commands were tested individually on Windows with Cline CLI 3.0.77 in disposable settings. Cline listed all three remote connections. No AI model, order or payment was used.

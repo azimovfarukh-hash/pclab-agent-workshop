@@ -32,3 +32,4 @@ Use compare_scene_models to choose a model. Use draft_media_brief, revise_media_
 - [Agent Benchmark](https://huggingface.co/datasets/tikitikum/agent-benchmark): Synthetic examples for evaluation.
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=pclab-24): Search all PC LAB 24 entries.
 - [Client setup](https://github.com/azimovfarukh-hash/pclab-agent-workshop): Gemini CLI, Cursor and Cline instructions.
+- [Copilot configuration](https://azimovfarukh-hash.github.io/pclab-agent-workshop/copilot-mcp.json): Choose individual connections with 20 tools across all three. Telegram offers are excluded.

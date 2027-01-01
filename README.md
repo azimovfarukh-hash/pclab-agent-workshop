@@ -16,6 +16,23 @@ Find a troubleshooting checklist for an AI coding assistant. Search by symptom o
 
 Choose one endpoint for the task. Tool names differ from the original workshop below.
 
+## Compare marketing plans and check ad performance in Dushanbe
+
+Connect to [Business Services](https://glama.ai/mcp/connectors/com.pclab-24.business-mcp/pc-lab-24-business-services) at `https://business-mcp.pclab-24.com/mcp`. Use the following pairs with MCP `tools/call`. No advertising account or purchase is required.
+
+| Question | Tool | Arguments |
+|---|---|---|
+| What services are available? | `search_pclab_services` | `{}` |
+| What changes between two plans? | `compare_promotion_plans` | `{"current":"plan.showcase","alternative":"plan.sales"}` |
+| What did each lead cost? | `calculate_campaign_metrics` | `{"spendTjs":500,"leads":20,"sales":4}` |
+| How do I start a website brief? | `create_consultation_report` | `{"service":"web.store","goal":"sales"}` |
+| Where is the blank checklist? | `get_consultation_template` | `{"topic":"agency","language":"en"}` |
+| Is my evidence missing? | `check_consultation_report` | `{"values":{"task":true,"proof":false,"limits":true}}` |
+
+The fictional campaign above costs **25 TJS per lead** and **125 TJS per sale**. Conversion is **20%**. Use aggregate totals only. A zero denominator returns `null`. Plan comparison separates monthly fees from launch fees and excludes ad spend. Save the Russian draft yourself. Keep client details offline and submit only flags for review.
+
+[Сравнение пакетов и стоимость обращения](https://azimovfarukh-hash.github.io/pclab-agent-workshop/#business) · [Агентство PC LAB 24](https://mcp.pclab-24.com/agency)
+
 ## Try the workshop on Hugging Face
 
 1. [Agent Doctor](https://huggingface.co/spaces/tikitikum/agent-doctor) runs four checks in your browser. Try **Retries** with three identical attempts and no new evidence. Compare the last two inputs before another run.

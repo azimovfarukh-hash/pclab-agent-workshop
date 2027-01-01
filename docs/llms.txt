@@ -4,6 +4,8 @@
 
 ## Agent Engineering
 
+- [Why does my coding agent keep retrying the same command?](https://azimovfarukh-hash.github.io/pclab-agent-workshop/coding-agent-retry-loop.html) · [Русский](https://azimovfarukh-hash.github.io/pclab-agent-workshop/coding-agent-retry-loop-ru.html)
+
 - [Troubleshooting guide](https://azimovfarukh-hash.github.io/pclab-agent-workshop/): Find a checklist when a coding agent repeats an error or reports success without evidence.
 - [Agent Engineering](https://engineering-mcp.pclab-24.com/): MCP endpoint https://engineering-mcp.pclab-24.com/mcp
 - [Server metadata](https://engineering-mcp.pclab-24.com/server-card.json): Current version and connection details.
@@ -12,12 +14,16 @@ Start with find_symptom_matches and read_checklists for an unfamiliar symptom. U
 
 ## Business Services
 
+- [How much did each lead cost in somoni?](https://azimovfarukh-hash.github.io/pclab-agent-workshop/cost-per-lead-tjs.html) · [Русский](https://azimovfarukh-hash.github.io/pclab-agent-workshop/cost-per-lead-tjs-ru.html)
+
 - [Service guide](https://business-mcp.pclab-24.com/): MCP endpoint https://business-mcp.pclab-24.com/mcp
 - [Server metadata](https://business-mcp.pclab-24.com/server-card.json): Current version and connection details.
 
 Use search_pclab_services for Dushanbe services, compare_promotion_plans for package choices and calculate_campaign_metrics for lead costs. For a brief, use get_consultation_template, create_consultation_report and check_consultation_report. A report does not book a consultation.
 
 ## Creative Studio
+
+- [How do I request a photo restoration brief without uploading a photo?](https://azimovfarukh-hash.github.io/pclab-agent-workshop/photo-restoration-brief.html) · [Русский](https://azimovfarukh-hash.github.io/pclab-agent-workshop/photo-restoration-brief-ru.html)
 
 - [Studio guide](https://creative-mcp.pclab-24.com/): MCP endpoint https://creative-mcp.pclab-24.com/mcp
 - [Server metadata](https://creative-mcp.pclab-24.com/server-card.json): Current version and connection details.

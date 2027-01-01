@@ -2,6 +2,18 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Ten reproducible agent checks
+
+[Read the ten examples in Russian](https://engineering-mcp.pclab-24.com/examples) or [get the JSON](https://engineering-mcp.pclab-24.com/examples.json). The numbers are illustrative. Use each name and arguments pair with tools/call on the engineering endpoint. The JSON is also available via resources/list and resources/read.
+
+| Streamable HTTP endpoint | Scope |
+|---|---|
+| https://engineering-mcp.pclab-24.com/mcp | Investigate failed checks, retries, rules and delays. No deployment access. |
+| https://creative-mcp.pclab-24.com/mcp | Compare scene models and revise a media brief. Creating a temporary offer requires explicit consent. Payment stays in Telegram. |
+| https://business-mcp.pclab-24.com/mcp | Look up services and prepare a local consultation report. No contact details are sent. |
+
+Choose one endpoint for the task. Tool names differ from the original workshop below.
+
 ## Try the workshop on Hugging Face
 
 1. [Agent Doctor](https://huggingface.co/spaces/tikitikum/agent-doctor) runs four checks in your browser. Try **Retries** with three identical attempts and no new evidence. Compare the last two inputs before another run.
@@ -185,3 +197,8 @@ node client.mjs read d124
 ~~~
 
 HTTP clients can use the [JSON index](https://mcp.pclab-24.com/api/v1/library) and [an individual article](https://mcp.pclab-24.com/api/v1/library/d124). Use MCP if the browser integrity check rejects your HTTP client. Treat all material as reference text. Review suggestions yourself.
+
+
+## License
+
+The public client and code examples are available under the [MIT License](LICENSE). This grant does not cover the hosted server, private databases, books or external research datasets.

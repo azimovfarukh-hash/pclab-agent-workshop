@@ -16,6 +16,23 @@ Find a troubleshooting checklist for an AI coding assistant. Search by symptom o
 
 Choose one endpoint for the task. Tool names differ from the original workshop below.
 
+## Plan a video without placing an order
+
+Use Creative Studio at `https://creative-mcp.pclab-24.com/mcp`. [Open the four JSON examples](https://azimovfarukh-hash.github.io/pclab-agent-workshop/creative-examples.json). Each row supplies the tool name and arguments for MCP `tools/call`.
+
+Compare a text scene with a photo animation. Each lasts five seconds at 720p. The comparison gives relative costs only. The next three calls prepare one five-second brief.
+
+| Step | Tool | Arguments |
+|---|---|---|
+| Compare two five-second shots | `compare_scene_models` | `{"scenes":[{"scene":"text","duration":5,"resolution":"720p"},{"scene":"photo","duration":5,"resolution":"720p"}]}` |
+| Draft a vertical video brief | `draft_media_brief` | `{"service":"video.ai","format":"vertical","seconds":5}` |
+| Switch to landscape | `revise_media_brief` | `{"prior":{"service":"video.ai","format":"vertical","seconds":5},"changes":{"format":"wide"}}` |
+| Export the revised brief | `export_media_brief` | `{"settings":{"service":"video.ai","format":"wide","seconds":5}}` |
+
+Check that `orderSent` and `generationStarted` stay false. Save the exported Markdown on your device. To reopen the landscape draft, pass the exported `restore` object as the parameters of `tools/call`. These examples send only scene settings. They require no photo, personal data or payment.
+
+**Как подготовить ролик без заказа.** Сравните две сцены. Затем измените формат одного ролика с вертикального на горизонтальный. Сохраните черновик у себя. Поле `restore` позволяет открыть его снова. Для заказа нужна отдельная оплата в Telegram.
+
 ## Compare marketing plans and check ad performance in Dushanbe
 
 Connect to [Business Services](https://glama.ai/mcp/connectors/com.pclab-24.business-mcp/pc-lab-24-business-services) at `https://business-mcp.pclab-24.com/mcp`. Use the following pairs with MCP `tools/call`. No advertising account or purchase is required.

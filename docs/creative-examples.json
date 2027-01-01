@@ -1,0 +1,69 @@
+{
+  "endpoint": "https://creative-mcp.pclab-24.com/mcp",
+  "examples": [
+    {
+      "task": "Compare two five-second shots",
+      "method": "tools/call",
+      "params": {
+        "name": "compare_scene_models",
+        "arguments": {
+          "scenes": [
+            {
+              "scene": "text",
+              "duration": 5,
+              "resolution": "720p"
+            },
+            {
+              "scene": "photo",
+              "duration": 5,
+              "resolution": "720p"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task": "Draft a vertical video brief",
+      "method": "tools/call",
+      "params": {
+        "name": "draft_media_brief",
+        "arguments": {
+          "service": "video.ai",
+          "format": "vertical",
+          "seconds": 5
+        }
+      }
+    },
+    {
+      "task": "Switch to landscape",
+      "method": "tools/call",
+      "params": {
+        "name": "revise_media_brief",
+        "arguments": {
+          "prior": {
+            "service": "video.ai",
+            "format": "vertical",
+            "seconds": 5
+          },
+          "changes": {
+            "format": "wide"
+          }
+        }
+      }
+    },
+    {
+      "task": "Export the revised brief",
+      "method": "tools/call",
+      "params": {
+        "name": "export_media_brief",
+        "arguments": {
+          "settings": {
+            "service": "video.ai",
+            "format": "wide",
+            "seconds": 5
+          }
+        }
+      }
+    }
+  ]
+}

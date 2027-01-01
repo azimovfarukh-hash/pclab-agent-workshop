@@ -1,5 +1,7 @@
 # PC LAB 24 Agent Workshop
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/azimovfarukh-hash/pclab-agent-workshop/badge)](https://scorecard.dev/viewer/?uri=github.com/azimovfarukh-hash/pclab-agent-workshop) · [MIT](LICENSE)
+
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
 ## Ten reproducible agent checks

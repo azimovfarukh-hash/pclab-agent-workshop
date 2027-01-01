@@ -62,6 +62,18 @@ Try asking “Using calculate_campaign_metrics, what did each lead cost if we sp
 
 **Для Gemini CLI.** Расширение подключает все три сервиса. Для проверки попробуйте расчёт стоимости обращения на вымышленных данных. Не передавайте секреты или личные данные. Создание платных предложений исключено.
 
+## Connect with Kiro
+
+Choose one task. Check the HTTPS address in Kiro before confirming. No tools are preapproved. Use anonymized examples only.
+
+| Task | Install |
+| --- | --- |
+| Find a retry loop or check release evidence | [Add PC LAB 24 Agent Engineering to Kiro](https://kiro.dev/launch/mcp/add?name=pclab-engineering&config=%7B%22url%22%3A%22https%3A%2F%2Fengineering-mcp.pclab-24.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
+| Compare marketing packages or calculate cost per lead | [Add PC LAB 24 Business Services to Kiro](https://kiro.dev/launch/mcp/add?name=pclab-business&config=%7B%22url%22%3A%22https%3A%2F%2Fbusiness-mcp.pclab-24.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
+| Choose a model or draft a media brief | [Add PC LAB 24 Creative Studio to Kiro](https://kiro.dev/launch/mcp/add?name=pclab-creative&config=%7B%22url%22%3A%22https%3A%2F%2Fcreative-mcp.pclab-24.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
+
+[How Kiro install links work](https://kiro.dev/docs/mcp/share/) · [Privacy](https://mcp.pclab-24.com/privacy) · [Support](https://github.com/azimovfarukh-hash/pclab-agent-workshop/issues)
+
 ## Ten reproducible agent checks
 
 [Read the ten examples in Russian](https://engineering-mcp.pclab-24.com/examples) or [get the JSON](https://engineering-mcp.pclab-24.com/examples.json). The numbers are illustrative. Use each name and arguments pair with tools/call on the engineering endpoint. The JSON is also available via resources/list and resources/read.

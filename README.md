@@ -4,6 +4,20 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Connect with Cursor
+
+[Open the tested Cursor configuration](https://azimovfarukh-hash.github.io/pclab-agent-workshop/cursor-mcp.json). Copy only the entries you need into the `mcpServers` object in your project's `.cursor/mcp.json`. Preserve existing entries. Review each endpoint in Cursor before enabling it. No key or local server is required.
+
+| Connection | Tools | First question |
+|---|---:|---|
+| `pclab24-engineering` | 9 | What evidence should I check when an agent repeats the same failing step? |
+| `pclab24-business` | 6 | What is the cost per lead for 500 TJS and 20 leads? |
+| `pclab24-creative` | 6 | How do a text scene and a photo animation compare at 720p for five seconds? |
+
+Cursor CLI reported all three servers ready and listed 21 tools. The Creative Studio connection includes `create_telegram_stars_offer`. Creating a temporary offer requires explicit consent. Payment happens separately in Telegram. Leave the studio disabled if you only need diagnostics. Keep tool confirmations enabled. Use anonymous inputs.
+
+**Для Cursor.** Выберите нужные подключения. Сохраните прежние настройки и подтверждение вызовов. Для диагностики достаточно одного подключения Agent Engineering. Студия позволяет создать предложение с вашего согласия. Оплата проходит отдельно в Telegram.
+
 ## Connect with Gemini CLI
 
 [Review the manifest](gemini-extension.json) before installing. This extension connects to three remote HTTPS servers. It includes nine engineering tools, six business tools and five creative tools. It leaves automatic trust off and excludes the tool that creates Telegram offers.

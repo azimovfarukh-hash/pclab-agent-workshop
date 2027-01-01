@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pclab24-engineering": {
+      "url": "https://engineering-mcp.pclab-24.com/mcp"
+    },
+    "pclab24-business": {
+      "url": "https://business-mcp.pclab-24.com/mcp"
+    },
+    "pclab24-creative": {
+      "url": "https://creative-mcp.pclab-24.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "pclab24-workshop",
+  "version": "1.0.0",
+  "mcpServers": {
+    "pclab24-engineering": {
+      "httpUrl": "https://engineering-mcp.pclab-24.com/mcp",
+      "trust": false,
+      "includeTools": [
+        "analyze_process_delays",
+        "calculate_workflow_metrics",
+        "detect_retry_loop",
+        "evaluate_rule_compliance",
+        "find_symptom_matches",
+        "get_handoff_protocol",
+        "lookup_pipeline_stage",
+        "read_checklists",
+        "verify_release_evidence"
+      ]
+    },
+    "pclab24-business": {
+      "httpUrl": "https://business-mcp.pclab-24.com/mcp",
+      "trust": false,
+      "includeTools": [
+        "calculate_campaign_metrics",
+        "check_consultation_report",
+        "compare_promotion_plans",
+        "create_consultation_report",
+        "get_consultation_template",
+        "search_pclab_services"
+      ]
+    },
+    "pclab24-creative": {
+      "httpUrl": "https://creative-mcp.pclab-24.com/mcp",
+      "trust": false,
+      "includeTools": [
+        "check_offer_expiry",
+        "compare_scene_models",
+        "draft_media_brief",
+        "export_media_brief",
+        "revise_media_brief"
+      ]
+    }
+  }
+}

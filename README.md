@@ -4,6 +4,20 @@
 
 Find a troubleshooting checklist for an AI coding assistant. Search by symptom or open one of 34 guides in English or Russian. Results are suggestions. Review them before acting.
 
+## Connect with Gemini CLI
+
+[Review the manifest](gemini-extension.json) before installing. This extension connects to three remote HTTPS servers. It includes nine engineering tools, six business tools and five creative tools. It leaves automatic trust off and excludes the tool that creates Telegram offers.
+
+```sh
+gemini extensions install https://github.com/azimovfarukh-hash/pclab-agent-workshop
+```
+
+Review the permissions. Restart Gemini CLI and run `/mcp list` to check the connections. Use only anonymous inputs. Selected tool arguments go to PC LAB 24. Never include credentials, customer records or private source code.
+
+Try asking “Using calculate_campaign_metrics, what did each lead cost if we spent 500 TJS and got 20 leads and four sales?” Expect 25 TJS per lead. For a single connection, use the endpoint table below instead of installing the extension.
+
+**Для Gemini CLI.** Расширение подключает все три сервиса. Для проверки попробуйте расчёт стоимости обращения на вымышленных данных. Не передавайте секреты или личные данные. Создание платных предложений исключено.
+
 ## Ten reproducible agent checks
 
 [Read the ten examples in Russian](https://engineering-mcp.pclab-24.com/examples) or [get the JSON](https://engineering-mcp.pclab-24.com/examples.json). The numbers are illustrative. Use each name and arguments pair with tools/call on the engineering endpoint. The JSON is also available via resources/list and resources/read.
